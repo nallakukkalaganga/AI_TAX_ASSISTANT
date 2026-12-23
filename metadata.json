@@ -1,0 +1,6 @@
+{
+  "name": "Tax Saving Assistant — FY 2025-26",
+  "description": "AI-powered Indian income tax planning and optimisation dashboard comparing Old and New Tax Regimes for FY 2025-26 (AY 2026-27) with personalised recommendations, deduction optimiser, reports, and step-by-step curriculum.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
