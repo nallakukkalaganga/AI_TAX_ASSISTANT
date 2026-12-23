@@ -67,21 +67,6 @@ An AI-powered Indian income tax planning and optimisation web application compar
 
 ---
 
-## Environment Variables
-Copy `.env.example` to `.env` for local runs. Never commit `.env` or real secrets.
-
-| Variable | Used By | Required | Default | Purpose |
-| --- | --- | --- | --- | --- |
-| `GEMINI_API_KEY` | `server.ts` | Yes (for AI routes) | — | Server-side Gemini API key (`@google/genai`) |
-| `PORT` | `server.ts`, `flask_reference/app.py` | No | `3000` (Node) / `5001` (Flask) | HTTP server port |
-| `SQLITE_DB_PATH` | `server/db.ts` | No | `./data/tax_assistant.sqlite` | Persistent SQLite path for Node.js app |
-| `NODE_ENV` | `server.ts` | No | unset (`development`) | Set to `production` to serve built `dist/` assets |
-| `DISABLE_HMR` | `vite.config.ts` | No | unset | Set to `true` to disable Vite HMR/WebSocket in proxied previews |
-| `APP_URL` | `.env.example` only | No | — | Hosting platform origin metadata (not read directly in app code) |
-| `FLASK_SQLITE_DB_PATH` | `flask_reference/app.py` | No | `flask_reference/reference_tax.sqlite` | Optional SQLite path for the standalone Flask reference |
-
----
-
 ## Getting Started
 
 ### Prerequisites
